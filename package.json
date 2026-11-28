@@ -1,0 +1,39 @@
+{
+  "name": "shark-devin-web",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Shark Devin-Web: Local-First Multi-Repo Polyglot Agentic Platform built on Next.js App Router and shark-sdk.",
+  "scripts": {
+    "dev": "next dev -p 3030",
+    "build": "next build",
+    "start": "next start -p 3030",
+    "typecheck": "tsc --noEmit",
+    "test:kernel": "tsx --test tests/kernel.test.ts",
+    "test:lsp": "tsx tests/lsp-smoke.test.ts",
+    "export-schema": "tsx scripts/export-schema.ts"
+  },
+  "dependencies": {
+    "shark-sdk": "^0.1.0",
+    "lucide-react": "^0.475.0",
+    "marked": "^15.0.7",
+    "mermaid": "^11.4.1",
+    "next": "^15.3.0",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "typescript": "^5.6.3",
+    "typescript-language-server": "^4.3.3",
+    "vscode-jsonrpc": "^8.2.0",
+    "vscode-languageserver-protocol": "^3.17.5",
+    "zod": "^3.25.76"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "autoprefixer": "^10.4.20",
+    "postcss": "^8.4.49",
+    "tailwindcss": "^3.4.17",
+    "tsx": "^4.19.2"
+  }
+}

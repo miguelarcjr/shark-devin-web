@@ -1,0 +1,14 @@
+node_modules/
+.next/
+data/
+out/
+.shark/
+_sharkrc/
+.env
+.env.*
+*.log
+*.db
+*.db-shm
+*.db-wal
+tsconfig.tsbuildinfo
+.DS_Store
