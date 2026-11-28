@@ -58,7 +58,7 @@ export async function runStructuredTurn<T>(opts: {
   provider: AIProvider;
   tracer: SharkTracer;
   submitToolName: string;
-  schema: z.ZodType<T, z.ZodTypeDef, any>;
+  schema: z.ZodType<T>;
   tools?: ToolDefinition<any>[];
   maxIterations?: number;
   timeoutMs?: number;
